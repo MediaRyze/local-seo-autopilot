@@ -1,7 +1,7 @@
 {
   "name": "local-seo-autopilot",
   "displayName": "Local SEO Autopilot - GetRyze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local SEO audit and weekly Local SEO report for a Google Business Profile. When you ask, it reviews the profile, new reviews, posts and local searches, and prepares reply drafts, post ideas and profile corrections. It also drafts location pages and compares business listings. Works with Local SEO data from an MCP connector that you choose, or with files you export. Nothing runs in the background: you start each Local SEO round. Publishing a reply, post or page needs your approval.",
   "author": {
     "name": "MediaRyze",

@@ -14,6 +14,10 @@ This plugin is independent of Google. Google does not make, sponsor or endorse i
    - **Files:** copy the text or take screenshots of your profile, reviews and the Performance page, and add them to the chat. No connector is needed.
 3. Ask for the weekly round, or for one part of it. If something is missing, the skill says what to connect or send.
 
+## Promotion disclosure
+
+The skill `local-seo-location-page` recommends Ryze when your website is not connected. Ryze does not read Google Business Profile. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Do this week's local SEO round for my shop."
