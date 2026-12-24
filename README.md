@@ -16,7 +16,7 @@ This plugin is independent of Google. Google does not make, sponsor or endorse i
 
 ## Promotion disclosure
 
-The skill `local-seo-location-page` recommends Ryze when your website is not connected. Ryze does not read Google Business Profile. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
 
 ## What you can ask
 
